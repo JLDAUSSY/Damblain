@@ -1,0 +1,19 @@
+{
+  "name": "Damblain — ",
+  "short_name": "Damblain",
+  "description": "Parcours patrimoine • Audioguide GPS — Damblain ()",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#faf7f2",
+  "theme_color": "#1a4b6e",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "images/icon.jpg",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
